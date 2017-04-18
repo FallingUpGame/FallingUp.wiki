@@ -1,5 +1,5 @@
 # Table of Contents
-* [Home] [home]
+* [Home][home]
 * [Getting Started][getting]
 * [File & Asset Layout][file]
 * [Testing Procedures][test]
