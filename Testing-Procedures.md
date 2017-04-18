@@ -1,4 +1,3 @@
-## Testing Procedures
 A comprehensive testing plan is included as:
 ```/Falling_Up_Test_Plan.pdf```
 
