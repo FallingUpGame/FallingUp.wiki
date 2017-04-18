@@ -12,8 +12,8 @@ This document lays out a testing strategy for _Falling Up_. It is a living docum
 1. Test for proper collision detection on all interactable objects and doors. It should not be possible for the player to leave the indoor Meadowlark Hills area.
 2. Test that doors open, close, and display proper animations.
 3. The elevator doors must open when the the palyer is near, and the player must be transported to another level upon entering the elevator.
-  * All doors with clear windows should open after the action button is pressed. Pressing the action button near an open door should close it. Doors without clear windows should not open.
-  * The door to the apartment bedroom (level 2) should not open until the pills in the apartment bathroom are consumed.
+    * All doors with clear windows should open after the action button is pressed. Pressing the action button near an open door should close it. Doors without clear windows should not open.
+    * The door to the apartment bedroom (level 2) should not open until the pills in the apartment bathroom are consumed.
 4. Ensure that scripting logic drives the player to progress in the intended order. 
 5. Ensure that textures are baked on the correct meshes, and that none are missing. Missing textures usually manifest themselves as dark grey meshes.
 6. Ensure that all interactable objects provide interaction prompts as intended.
