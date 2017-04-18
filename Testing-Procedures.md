@@ -12,26 +12,28 @@ This document lays out a testing strategy for _Falling Up_. It is a living docum
 1. Test for proper collision detection on all interactable objects and doors. It should not be possible for the player to leave the indoor Meadowlark Hills area.
 2. Test that doors open, close, and display proper animations.
 3. The elevator doors must open when the the palyer is near, and the player must be transported to another level upon entering the elevator.
-* All doors with clear windows should open after the action button is pressed. Pressing the action button near an open door should close it. Doors without clear windows should not open.
-* The door to the apartment bedroom (level 2) should not open until the pills in the apartment bathroom are consumed.
+  * All doors with clear windows should open after the action button is pressed. Pressing the action button near an open door should close it. Doors without clear windows should not open.
+  * The door to the apartment bedroom (level 2) should not open until the pills in the apartment bathroom are consumed.
 4. Ensure that scripting logic drives the player to progress in the intended order. 
 5. Ensure that textures are baked on the correct meshes, and that none are missing. Missing textures usually manifest themselves as dark grey meshes.
 6. Ensure that all interactable objects provide interaction prompts as intended.
-* (level 1) The puzzle should play video and audio (TreePuzzle -- TreePuzzle).
-* (level 1) The Accounts Payable Sign should play audio (Key_Forgot_To_Pay_Wav)..
-* (level 1) The Deck of Card should play video (Cards).
-* (level 1) The Book should play video (Library).
-* (level 1) The Horse Painting should play video and audio (Horsepainting -- HorsePainting).
-* (level 1) The Pool Table should play video (Cueball).
-* (level 2) The Carousel should play video and audio (Carousel -- Loren_She_Loved_Those_Wav).
-* (level 2) The helmet should play audio (Loren_Truth_2500).
-* (level 2) The Tractor Photo should play audio and video (TractorPhoto).
-* (level 2) The Golden Gate Bridge picture should play audio (Bill_Golden_Gate_Wav).
-* (level 2) The Shower should play audio (Loren_Sink_1000).
-* (level 2) The Pill Bottle should play audio (Kay_I_m_Sorry_Wave).
-* (level 2) The Coffee Table Hat should play audio (Loren_Della_s_Cancer_Wav).
-* (level 2) The Cardboard Box should play audio (Kay_Time_To_Move_Wav).
-* (level 2) The stereo should play audio and video upon insertion of the CD -- this is the final memory (FinalAudio -- FinalVideo). 
+* Ground Floor
+  * The puzzle should play video and audio (TreePuzzle -- TreePuzzle).
+  * The Accounts Payable Sign should play audio (Key_Forgot_To_Pay_Wav)..
+  * The Deck of Card should play video (Cards).
+  * The Book should play video (Library).
+  * The Horse Painting should play video and audio (Horsepainting -- HorsePainting).
+  * The Pool Table should play video (Cueball).
+* Apartment
+  * The Carousel should play video and audio (Carousel -- Loren_She_Loved_Those_Wav).
+  * The helmet should play audio (Loren_Truth_2500).
+  * The Tractor Photo should play audio and video (TractorPhoto).
+  * The Golden Gate Bridge picture should play audio (Bill_Golden_Gate_Wav).
+  * The Shower should play audio (Loren_Sink_1000).
+  * The Pill Bottle should play audio (Kay_I_m_Sorry_Wave).
+  * The Coffee Table Hat should play audio (Loren_Della_s_Cancer_Wav).
+  * The Cardboard Box should play audio (Kay_Time_To_Move_Wav).
+  * The stereo should play audio and video upon insertion of the CD -- this is the final memory (FinalAudio -- FinalVideo). 
 
 ## PERFORMANCE TESTING
 1. Given current graphical flourishes, we’re targeting 60FPS on all platforms. Framerate should not dip below 30 on non-VR systems, and should not dip below 60 on VR systems. 
