@@ -3,7 +3,7 @@
 * [Getting Started][getting]
 * [File & Asset Layout][file]
 * [Testing Procedures][test]
-* [Gameplay Alterations][test]
+* [Gameplay Alterations][gameplay]
 
 [home]: https://github.com/FallingUpGame/FallingUp/wiki
 [getting]: https://github.com/FallingUpGame/FallingUp/wiki/Getting-Started
