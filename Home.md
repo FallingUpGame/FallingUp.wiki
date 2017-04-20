@@ -29,8 +29,8 @@ Traverse the halls of Meadowlark Hills in search of forgotten memories. Interact
 ---
 
 ### Game Trailer
-[![Falling Up Trailer](http://i.imgur.com/7dVxzRE.png)](https://www.youtube.com/watch?v=BFuluIy-5QY "Falling Up Trailer")
-<a href="https://www.youtube.com/watch?v=BFuluIy-5QY" target="_blank">example</a>
+[![Falling Up Trailer](http://i.imgur.com/7dVxzRE.png)](https://www.youtube.com/watch?v=BFuluIy-5QY "Falling Up Trailer"){:target="_blank"}
+
 ### Screenshots
 ![Start Screen Screenshot](http://i.imgur.com/L7FRiQd.png)
 ![Apartment Screenshot](http://i.imgur.com/J77QWGn.png)
