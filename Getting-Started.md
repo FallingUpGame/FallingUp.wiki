@@ -4,4 +4,4 @@ _Falling Up_ is built in the [Unreal Engine](https://www.unrealengine.com/what-i
 
 To get started, clone this repository and launch the project via the ```FallingUpVR.uproject``` file. If using version control, using [GitHub Desktop](https://desktop.github.com) is highly recommended.
 
-There are four branches currently. The Master branch should be where most of your changes will take place. There is also a branch for each of the development platforms (Android, WindowsMac, OculusRift). This is mostly for packaging purposes since each platform has different settings and controls. 
+The ```Master``` branch is where all platform-independent changes should take place. There is a branch for each of the currently shipping platforms (```Android```, ```WindowsMac```, ```OculusRift```). These branches should be routinely kept up to date with the master branch -- the only changes to these branches should be those that are platform specific. For example, the controls between the Android and OculusRift versions are different; these configuration changes should be reflected in each non-master branch.
