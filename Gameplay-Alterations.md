@@ -20,6 +20,6 @@ Interactions with memory objects is handled in two sections of the Player bluepr
 
 Falling Up is capable of being built on several platforms, choosable at the time of packaging. However, the different versions will have varying settings, so a repo that allows for multiplatform differences needs to be set up.
 
-## Adjusting Door Interactions
+## Future Additions
 
 Check the issues tab on GitHub to see future additions and bugs to work on.
