@@ -9,7 +9,7 @@ _Falling Up_ was originally developed by the [KSU Anthropology Department](https
 ### Download Links
 
 #### Beta
-a
+
 |                         Windows PC                         |                             Mac                            |                      Google Cardboard                      |                         Oculus Rift                        |
 |:----------------------------------------------------------:|:----------------------------------------------------------:|:----------------------------------------------------------:|:----------------------------------------------------------:|
 | [Version 0.5](https://www.youtube.com/watch?v=dQw4w9WgXcQ) | [Version 0.5](https://www.youtube.com/watch?v=dQw4w9WgXcQ) | [Version 0.5](https://www.youtube.com/watch?v=dQw4w9WgXcQ) | [Version 0.5](https://www.youtube.com/watch?v=dQw4w9WgXcQ) |
